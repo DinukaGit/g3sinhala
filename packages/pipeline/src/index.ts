@@ -1,0 +1,166 @@
+export {
+  type Progress,
+  nullProgress,
+  createConsoleProgress,
+} from "./progress.js"
+export { processWithConcurrency } from "./concurrency.js"
+export { extractPDF, type ExtractOptions } from "./pdf-extraction.js"
+export {
+  classifyPageText,
+  buildClassifyConfig,
+  type ClassifyConfig,
+  type PageInput,
+} from "./text-classification.js"
+export {
+  classifyPageImages,
+  buildImageClassifyConfig,
+  type ImageClassifyConfig,
+} from "./image-filtering.js"
+export {
+  filterPageImageMeaningfulness,
+  buildMeaningfulnessConfig,
+  type MeaningfulnessConfig,
+  type MeaningfulnessPageInput,
+} from "./image-meaningfulness.js"
+export {
+  cropPageImages,
+  applyCrops,
+  applyCrop,
+  buildCroppingConfig,
+  getCroppedImageId,
+  type AppliedCrop,
+  type CroppingConfig,
+  type CroppingPageInput,
+} from "./image-cropping.js"
+export {
+  segmentPageImages,
+  applySegmentation,
+  buildSegmentationConfig,
+  getSegmentedImageId,
+  type AppliedSegment,
+  type SegmentationConfig,
+  type SegmentationPageInput,
+} from "./image-segmentation.js"
+export { grayscaleStdDev } from "./image-complexity.js"
+export {
+  extractMetadata,
+  buildMetadataConfig,
+  type MetadataConfig,
+  type MetadataPageInput,
+} from "./metadata-extraction.js"
+export {
+  generateBookSummary,
+  buildBookSummaryConfig,
+  type BookSummaryConfig,
+  type BookSummaryPageInput,
+} from "./book-summary.js"
+export {
+  sectionPage,
+  buildSectioningConfig,
+  buildGroupSummaries,
+  type SectioningConfig,
+  type SectionPageInput,
+} from "./page-sectioning.js"
+export {
+  renderPage,
+  buildRenderStrategyResolver,
+  type RenderConfig,
+  type RenderPageInput,
+  type RenderSectionInput,
+  type SectionPart,
+  type TextInput,
+  type ImageInput,
+} from "./web-rendering.js"
+export { renderSectionLlm } from "./render-llm.js"
+export {
+  createTemplateEngine,
+  renderSectionTemplate,
+  type TemplateEngine,
+} from "./render-template.js"
+export {
+  getBaseLanguage,
+  normalizeLocale,
+  buildLanguageContext,
+  buildTranslationLanguageContext,
+  type LanguageContext,
+  type TranslationLanguageContext,
+} from "./language-context.js"
+export {
+  translatePageText,
+  buildTranslationConfig,
+  type TranslationConfig,
+} from "./translation.js"
+export {
+  captionPageImages,
+  buildCaptionConfig,
+  extractImageIds,
+  type CaptionConfig,
+  type CaptionPageInput,
+} from "./image-captioning.js"
+export {
+  generateGlossary,
+  buildGlossaryConfig,
+  stripHtml,
+  collectPageTexts,
+  type GlossaryConfig,
+  type GenerateGlossaryOptions,
+} from "./glossary.js"
+export { validateSectionHtml } from "./validate-html.js"
+export {
+  generateQuiz,
+  generateAllQuizzes,
+  buildQuizGenerationConfig,
+  extractTextFromHtml,
+  isContentPage,
+  batchPages,
+  type QuizConfig,
+  type QuizPageInput,
+} from "./quiz-generation.js"
+export { buildTextCatalog } from "./text-catalog.js"
+export {
+  resolveVoice,
+  resolveInstructions,
+  resolveProviderForLanguage,
+  isSpeakableText,
+  stripEmojis,
+  loadVoicesConfig,
+  loadSpeechInstructions,
+  generateSpeechFile,
+  type VoiceMaps,
+  type InstructionsMap,
+  type GenerateSpeechFileOptions,
+  type ProviderRouting,
+} from "./speech.js"
+export {
+  translateCatalogBatch,
+  buildCatalogTranslationConfig,
+  getTargetLanguages,
+  type CatalogTranslationConfig,
+} from "./catalog-translation.js"
+export { loadConfig, loadBookConfig, deepMerge } from "./config.js"
+export { runPipeline, type RunPipelineOptions } from "./pipeline.js"
+export { runFullPipeline, type FullPipelineOptions } from "./pipeline-dag.js"
+export {
+  runDAG,
+  runPipelineDAG,
+  type DAGNode,
+  type DAGResult,
+  type NodeStatus,
+  type StepExecutor,
+  type PipelineDAGResult,
+} from "./dag.js"
+export {
+  packageAdtWeb,
+  type PackageAdtWebOptions,
+  renderPageHtml,
+  NAV_HTML,
+  type RenderPageOptions,
+  buildPreviewTailwindCss,
+  buildGlossaryJson,
+  buildImageMap,
+  rewriteImageUrls,
+  htmlToXhtml,
+  renderQuizHtml,
+  buildQuizAnswers,
+  pad3,
+} from "./package-web.js"
